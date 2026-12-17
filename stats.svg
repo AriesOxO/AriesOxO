@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 283" width="520">
+<title>按仓库主要语言计数，JavaScript 3，Python 2，C# 1，HTML 1，PowerShell 1，Ruby 1，Rust 1</title>
+<style>text{font:16px system-ui,sans-serif;fill:#24292f}@media(prefers-color-scheme:dark){text{fill:#e6edf3}}</style>
+<text x="8" y="24">主要语言 · 按仓库数量排名</text>
+<text x="8" y="60">JavaScript</text>
+<rect x="150" y="48" width="318" height="13" rx="6" fill="#8797ac" opacity=".2"/>
+<rect x="150" y="48" width="318.0" height="13" rx="6" fill="#159889"/>
+<text x="482" y="60">3</text>
+<text x="8" y="93">Python</text>
+<rect x="150" y="81" width="318" height="13" rx="6" fill="#8797ac" opacity=".2"/>
+<rect x="150" y="81" width="212.0" height="13" rx="6" fill="#159889"/>
+<text x="482" y="93">2</text>
+<text x="8" y="126">C#</text>
+<rect x="150" y="114" width="318" height="13" rx="6" fill="#8797ac" opacity=".2"/>
+<rect x="150" y="114" width="106.0" height="13" rx="6" fill="#159889"/>
+<text x="482" y="126">1</text>
+<text x="8" y="159">HTML</text>
+<rect x="150" y="147" width="318" height="13" rx="6" fill="#8797ac" opacity=".2"/>
+<rect x="150" y="147" width="106.0" height="13" rx="6" fill="#159889"/>
+<text x="482" y="159">1</text>
+<text x="8" y="192">PowerShell</text>
+<rect x="150" y="180" width="318" height="13" rx="6" fill="#8797ac" opacity=".2"/>
+<rect x="150" y="180" width="106.0" height="13" rx="6" fill="#159889"/>
+<text x="482" y="192">1</text>
+<text x="8" y="225">Ruby</text>
+<rect x="150" y="213" width="318" height="13" rx="6" fill="#8797ac" opacity=".2"/>
+<rect x="150" y="213" width="106.0" height="13" rx="6" fill="#159889"/>
+<text x="482" y="225">1</text>
+<text x="8" y="258">Rust</text>
+<rect x="150" y="246" width="318" height="13" rx="6" fill="#8797ac" opacity=".2"/>
+<rect x="150" y="246" width="106.0" height="13" rx="6" fill="#159889"/>
+<text x="482" y="258">1</text>
+</svg>
