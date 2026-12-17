@@ -1,29 +1,67 @@
-# 你好，我是 meow 🐾
+# 你好，我是 meow 🐈‍⬛
 
-**全栈工程师 · 独立开发者**
+<p align="center">
+  <img src="./assets/meow.gif" alt="meow 的像素猫开发者主页横幅" width="100%" />
+</p>
 
-我喜欢把日常遇到的麻烦做成工具。记不住终端命令，就写了 piz。桌上有台闲置的安卓手机，就把它变成了电脑监控副屏。
+<p align="center">
+  <strong>全栈工程师 · 独立开发者 · AI 工具构建者</strong><br />
+  把灵感写成代码，把日常问题做成真正好用的工具。
+</p>
 
-[技术博客](https://ariesoxo.github.io/) · [全部仓库](https://github.com/AriesOxO?tab=repositories)
+<p align="center">
+  <a href="https://ariesoxo.github.io/">✦ 技术博客</a>　·　<a href="https://github.com/AriesOxO?tab=repositories">⌘ 全部项目</a>　·　<a href="https://github.com/AriesOxO">↗ GitHub</a>
+</p>
 
-## 精选项目
+<p align="center">
+  <img src="https://img.shields.io/badge/Rust-111827?style=for-the-badge&logo=rust&logoColor=F97316" alt="Rust" />
+  <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=38BDF8" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=60A5FA" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/AI_工具-111827?style=for-the-badge&logo=openai&logoColor=A78BFA" alt="AI 工具" />
+</p>
 
-[**piz**](https://github.com/AriesOxO/piz) · Rust / AI<br>
-用自然语言描述任务，生成适合当前系统和 Shell 的命令，确认后再执行。
+## ✦ 精选作品　<span style="color:#8b949e">/ SELECTED BUILDS</span>
 
-[**GlanceRelay · 屏脉**](https://github.com/AriesOxO/GlanceRelay) · Windows / Android<br>
-用旧手机实时查看电脑温度、功耗和网速，支持局域网和蓝牙直连。
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🦀 <a href="https://github.com/AriesOxO/piz">piz</a></h3>
+      <p>自然语言驱动的终端命令助手。理解当前系统和 Shell，生成命令后由你确认执行。</p>
+      <img src="https://img.shields.io/badge/Rust-7C3AED?style=flat-square&logo=rust&logoColor=white" alt="Rust" /> <img src="https://img.shields.io/badge/AI-111827?style=flat-square&logo=openai&logoColor=white" alt="AI" /> <img src="https://img.shields.io/github/stars/AriesOxO/piz?style=flat-square&color=F59E0B&label=stars" alt="piz stars" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>📱 <a href="https://github.com/AriesOxO/GlanceRelay">GlanceRelay · 屏脉</a></h3>
+      <p>把闲置安卓手机变成电脑副屏，实时查看温度、功耗和网速，局域网与蓝牙直连。</p>
+      <img src="https://img.shields.io/badge/Windows-2563EB?style=flat-square&logo=windows&logoColor=white" alt="Windows" /> <img src="https://img.shields.io/badge/Android-16A34A?style=flat-square&logo=android&logoColor=white" alt="Android" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌀 <a href="https://github.com/AriesOxO/fnos-fan-control">fnos-fan-control</a></h3>
+      <p>给飞牛 NAS 的风扇加上自定义温控曲线与 Web 管理界面。</p>
+      <img src="https://img.shields.io/badge/Python-2563EB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=white" alt="Linux" /> <img src="https://img.shields.io/github/stars/AriesOxO/fnos-fan-control?style=flat-square&color=F59E0B&label=stars" alt="fan control stars" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🖥️ <a href="https://github.com/AriesOxO/MemCommitMonitor">MemCommitMonitor</a></h3>
+      <p>Windows 提交内存监控与管理工具，观察系统内存压力。</p>
+      <img src="https://img.shields.io/badge/C%23-7C3AED?style=flat-square&logo=csharp&logoColor=white" alt="C sharp" /> <img src="https://img.shields.io/badge/Windows-2563EB?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🐾 <a href="https://github.com/AriesOxO/meowcode">MeowCode</a></h3>
+      <p>支持多模型的轻量级 AI 编码助手。</p>
+      <img src="https://img.shields.io/badge/Python-2563EB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/LLM-A78BFA?style=flat-square&logo=openai&logoColor=white" alt="LLM" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>⌨️ 正在构建</h3>
+      <p>Rust、Python、TypeScript 与 AI。持续打磨小工具，也持续记录它们如何变好。</p>
+      <a href="https://github.com/AriesOxO?tab=repositories">更多开源项目 →</a>
+    </td>
+  </tr>
+</table>
 
-[**fnos-fan-control**](https://github.com/AriesOxO/fnos-fan-control) · Python / Linux<br>
-在浏览器里为飞牛 NAS 设置温控曲线，让风扇随温度自动调速。
-
-[**MemCommitMonitor**](https://github.com/AriesOxO/MemCommitMonitor) · C# / Windows<br>
-监控 Windows 已提交内存，跟踪系统内存压力。
-
-[**MeowCode**](https://github.com/AriesOxO/meowcode) · Python / AI<br>
-在一个轻量级编程助手里切换多种大模型。
-
-## 最近写的文章
+## ✎ 开发手记　<span style="color:#8b949e">/ LATEST NOTES</span>
 
 <!-- posts:start -->
 - [fnOS 风扇控制 v1.1.3：为什么保存成功，刷新后却变回原值？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/nas/2026/12/13/fnos-fan-control-v1.1.3-fixes.html)
@@ -33,9 +71,7 @@
 - [辣评开发记录（三十一）｜从邮箱到手机号，正式版少了哪些功能？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/%E4%BA%A7%E5%93%81%E8%BF%AD%E4%BB%A3/2026/11/30/%E8%BE%A3%E8%AF%84%E4%BB%8E%E6%B5%8B%E8%AF%95%E7%89%88%E5%88%B0%E6%AD%A3%E5%BC%8F%E7%89%88.html)
 <!-- posts:end -->
 
-## 技术与开源
-
-后端与工具开发用 Rust、Python、Go、Java 和 C#，前端用 Vue 和 TypeScript。
+## ◈ 开源动态　<span style="color:#8b949e">/ OPEN SOURCE</span>
 
 <!-- stats:start -->
 **14 个非 Fork 公开仓库 · 79 个 Star**
@@ -43,4 +79,4 @@
 ![按仓库主要语言计数，Python 3，C# 2，JavaScript 2，HTML 1，PowerShell 1，Ruby 1，Rust 1](./stats.svg)
 <!-- stats:end -->
 
-写代码之外，喜欢摄影、阅读、运动，也爱折腾数码设备。
+<p align="center"><sub>摄影 · 阅读 · 运动 · 数码　　/　　Build small things. Make them useful. 🐾</sub></p>
