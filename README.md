@@ -40,7 +40,7 @@
 <!-- stats:start -->
 **14 个非 Fork 公开仓库 · 79 个 Star**
 
-![按仓库主要语言计数，JavaScript 3，Python 2，C# 1，HTML 1，PowerShell 1，Ruby 1，Rust 1](./stats.svg)
+![按仓库主要语言计数，Python 3，C# 2，JavaScript 2，HTML 1，PowerShell 1，Ruby 1，Rust 1](./stats.svg)
 <!-- stats:end -->
 
 写代码之外，喜欢摄影、阅读、运动，也爱折腾数码设备。
