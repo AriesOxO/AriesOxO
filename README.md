@@ -64,19 +64,19 @@
 ## ✎ 开发手记　<span style="color:#8b949e">/ LATEST NOTES</span>
 
 <!-- posts:start -->
+- [GlanceRelay v1.1.1 更新](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/2026/12/18/glancerelay-update.html)
+- [Context7 查询失败后，我怎样恢复了文档查询](https://ariesoxo.github.io/%E5%B7%A5%E5%85%B7%E5%88%86%E4%BA%AB/2026/12/18/context7-codex-oauth-repair.html)
+- [从本地模型监控需求出发：把旧手机变成 Windows 性能屏](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/2026/12/18/glancerelay-origin.html)
+- [把 Qwen4-35B-A3B 跑在 8 GB 显存电脑上：Windows 本地部署实录](https://ariesoxo.github.io/ai/%E6%9C%AC%E5%9C%B0%E6%A8%A1%E5%9E%8B/2026/12/18/qwen4-local-model-windows.html)
 - [fnOS 风扇控制 v1.1.3：为什么保存成功，刷新后却变回原值？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/nas/2026/12/13/fnos-fan-control-v1.1.3-fixes.html)
-- [辣评开发记录（三十三）｜同一张 Excel 分组表再导一次，会改掉哪些作品？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86/2026/12/13/laping-excel-import.html)
-- [piz 开发日志番外｜同一句「构建项目」，换个目录怎么还拿到旧命令？](https://ariesoxo.github.io/rust/cli/ai/2026/12/13/piz-cache.html)
-- [辣评开发记录（三十二）｜有了账号，以前的评论算谁的？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/%E4%BA%A7%E5%93%81%E8%BF%AD%E4%BB%A3/2026/12/11/%E8%BE%A3%E8%AF%84%E4%BB%8E%E7%94%A8%E6%88%B7%E4%BD%93%E7%B3%BB%E5%88%B0%E7%A8%B3%E5%AE%9A%E5%8F%91%E5%B8%83.html)
-- [辣评开发记录（三十一）｜从邮箱到手机号，正式版少了哪些功能？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/%E4%BA%A7%E5%93%81%E8%BF%AD%E4%BB%A3/2026/11/30/%E8%BE%A3%E8%AF%84%E4%BB%8E%E6%B5%8B%E8%AF%95%E7%89%88%E5%88%B0%E6%AD%A3%E5%BC%8F%E7%89%88.html)
 <!-- posts:end -->
 
 ## ◈ 开源动态　<span style="color:#8b949e">/ OPEN SOURCE</span>
 
 <!-- stats:start -->
-**14 个非 Fork 公开仓库 · 79 个 Star**
+**15 个非 Fork 公开仓库 · 79 个 Star**
 
-![按仓库主要语言计数，Python 3，C# 2，JavaScript 2，HTML 1，PowerShell 1，Ruby 1，Rust 1](./stats.svg)
+![按仓库主要语言计数，JavaScript 4，Python 3，C# 1，HTML 1，PowerShell 1，Ruby 1，Rust 1](./stats.svg)
 <!-- stats:end -->
 
 <p align="center"><sub>摄影 · 阅读 · 运动 · 数码　　/　　Build small things. Make them useful. 🐾</sub></p>
