@@ -64,11 +64,11 @@
 ## ✎ 开发手记　<span style="color:#8b949e">/ LATEST NOTES</span>
 
 <!-- posts:start -->
-- [GlanceRelay v1.1.1 更新](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/2026/12/18/glancerelay-update.html)
-- [Context7 查询失败后，我怎样恢复了文档查询](https://ariesoxo.github.io/%E5%B7%A5%E5%85%B7%E5%88%86%E4%BA%AB/2026/12/18/context7-codex-oauth-repair.html)
-- [从本地模型监控需求出发：把旧手机变成 Windows 性能屏](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/2026/12/18/glancerelay-origin.html)
-- [把 Qwen4-35B-A3B 跑在 8 GB 显存电脑上：Windows 本地部署实录](https://ariesoxo.github.io/ai/%E6%9C%AC%E5%9C%B0%E6%A8%A1%E5%9E%8B/2026/12/18/qwen4-local-model-windows.html)
-- [fnOS 风扇控制 v1.1.3：为什么保存成功，刷新后却变回原值？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/nas/2026/12/13/fnos-fan-control-v1.1.3-fixes.html)
+- [店务通开发记录（一）｜把多平台经营数据放到一个看板：店务通的起点](https://ariesoxo.github.io/dianwutong/01-origin/)
+- [店务通开发记录（二）｜一次同步会经过哪些边界：店务通的架构取舍](https://ariesoxo.github.io/dianwutong/02-architecture/)
+- [店务通开发记录（三）｜登录成功以后，怎样安全复用平台会话](https://ariesoxo.github.io/dianwutong/03-platform-sessions/)
+- [店务通开发记录（四）｜昨天还在的收入，为什么被历史同步抹掉了](https://ariesoxo.github.io/dianwutong/04-data-history/)
+- [店务通开发记录（五）｜到点就运行为什么不够：持久任务与取消恢复](https://ariesoxo.github.io/dianwutong/05-scheduler/)
 <!-- posts:end -->
 
 ## ◈ 开源动态　<span style="color:#8b949e">/ OPEN SOURCE</span>
