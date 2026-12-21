@@ -64,17 +64,17 @@
 ## ✎ 开发手记　<span style="color:#8b949e">/ LATEST NOTES</span>
 
 <!-- posts:start -->
+- [屏脉 GlanceRelay 开发记录（五）｜v1.4.1：统一电脑与手机的设置布局](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/21/glancerelay-141-controls.html)
+- [屏脉 GlanceRelay 开发记录（四）｜v1.4.0：给性能副屏加一条 USB 数据线通道](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/20/glancerelay-140-usb.html)
 - [店务通开发记录（一）｜把多平台经营数据放到一个看板：店务通的起点](https://ariesoxo.github.io/dianwutong/01-origin/)
 - [店务通开发记录（二）｜一次同步会经过哪些边界：店务通的架构取舍](https://ariesoxo.github.io/dianwutong/02-architecture/)
 - [店务通开发记录（三）｜登录成功以后，怎样安全复用平台会话](https://ariesoxo.github.io/dianwutong/03-platform-sessions/)
-- [店务通开发记录（四）｜昨天还在的收入，为什么被历史同步抹掉了](https://ariesoxo.github.io/dianwutong/04-data-history/)
-- [店务通开发记录（五）｜到点就运行为什么不够：持久任务与取消恢复](https://ariesoxo.github.io/dianwutong/05-scheduler/)
 <!-- posts:end -->
 
 ## ◈ 开源动态　<span style="color:#8b949e">/ OPEN SOURCE</span>
 
 <!-- stats:start -->
-**15 个非 Fork 公开仓库 · 79 个 Star**
+**15 个非 Fork 公开仓库 · 100 个 Star**
 
 ![按仓库主要语言计数，JavaScript 4，Python 3，C# 1，HTML 1，PowerShell 1，Ruby 1，Rust 1](./stats.svg)
 <!-- stats:end -->
