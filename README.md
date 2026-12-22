@@ -74,7 +74,7 @@
 ## ◈ 开源动态　<span style="color:#8b949e">/ OPEN SOURCE</span>
 
 <!-- stats:start -->
-**15 个非 Fork 公开仓库 · 100 个 Star**
+**15 个非 Fork 公开仓库 · 101 个 Star**
 
 ![按仓库主要语言计数，JavaScript 4，Python 3，C# 1，HTML 1，PowerShell 1，Ruby 1，Rust 1](./stats.svg)
 <!-- stats:end -->
