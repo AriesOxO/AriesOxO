@@ -64,17 +64,17 @@
 ## ✎ 开发手记　<span style="color:#8b949e">/ LATEST NOTES</span>
 
 <!-- posts:start -->
+- [屏脉 GlanceRelay 开发记录（七）｜把旧手机变成电脑监控屏，微信里就能用屏脉](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/24/glancerelay-guide.html)
 - [Mac 和 Windows 怎么同步 Codex？](https://ariesoxo.github.io/ai/2026/12/24/codex-profile-sync.html)
 - [fnOS 风扇控制开发日志（五）｜HTTPS 桌面上，风扇控制器怎么只剩一个白窗口？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/24/fnos-fan-control-v115-gateway.html)
 - [屏脉 GlanceRelay 开发记录（六）｜《守望先锋》跑了 5.5 秒，屏脉一帧也没数到](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/24/glancerelay-153-game.html)
 - [屏脉 GlanceRelay 开发记录（五）｜按钮缩小了，手指还能点得准吗？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/21/glancerelay-141-controls.html)
-- [屏脉 GlanceRelay 开发记录（四）｜手机就摆在电脑旁，能不能插根 USB 线看数据？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/20/glancerelay-140-usb.html)
 <!-- posts:end -->
 
 ## ◈ 开源动态　<span style="color:#8b949e">/ OPEN SOURCE</span>
 
 <!-- stats:start -->
-**15 个非 Fork 公开仓库 · 101 个 Star**
+**15 个非 Fork 公开仓库 · 102 个 Star**
 
 ![按仓库主要语言计数，JavaScript 4，Python 3，C# 1，HTML 1，PowerShell 1，Ruby 1，Rust 1](./stats.svg)
 <!-- stats:end -->
