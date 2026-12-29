@@ -64,11 +64,11 @@
 ## ✎ 开发手记　<span style="color:#8b949e">/ LATEST NOTES</span>
 
 <!-- posts:start -->
-- [辣评开发记录（四十三）｜小辣知道我在看哪篇，能告诉我作者吗？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/27/xiaola-boundaries.html)
-- [辣评开发记录（四十二）｜问小辣比赛怎么样，怎么翻起了使用说明？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/27/xiaola-planning.html)
-- [屏脉 GlanceRelay 开发记录（七）｜把旧手机变成电脑监控屏，微信里就能用屏脉](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/24/glancerelay-guide.html)
-- [Mac 和 Windows 怎么同步 Codex？](https://ariesoxo.github.io/ai/2026/12/24/codex-profile-sync.html)
-- [fnOS 风扇控制开发日志（五）｜HTTPS 桌面上，风扇控制器怎么只剩一个白窗口？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/24/fnos-fan-control-v115-gateway.html)
+- [辣评开发记录（四十二）｜图解小辣 Agent（一）调研过 Eino 和 LangGraph，为什么先用 Go 自己写？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/27/xiaola-architecture.html)
+- [辣评开发记录（四十四）｜图解小辣 Agent（三）“这篇谁写的”，助手怎样接住下一句？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/27/xiaola-boundaries.html)
+- [辣评开发记录（四十九）｜图解小辣 Agent（八）查到了 44 条评论，为什么没答出来？一次故障与修复](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/27/xiaola-evaluation.html)
+- [辣评开发记录（四十八）｜图解小辣 Agent（七）新消息插队后，“看第二条”会打开哪一条？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/27/xiaola-inbox.html)
+- [辣评开发记录（四十五）｜图解小辣 Agent（四）照片最多传几张？小知识库怎么选对规则](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/27/xiaola-knowledge.html)
 <!-- posts:end -->
 
 ## ◈ 开源动态　<span style="color:#8b949e">/ OPEN SOURCE</span>
