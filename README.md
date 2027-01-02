@@ -64,11 +64,11 @@
 ## ✎ 开发手记　<span style="color:#8b949e">/ LATEST NOTES</span>
 
 <!-- posts:start -->
-- [辣评开发记录（四十二）｜图解小辣 Agent（一）调研过 Eino 和 LangGraph，为什么先用 Go 自己写？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/27/xiaola-architecture.html)
-- [辣评开发记录（四十四）｜图解小辣 Agent（三）“这篇谁写的”，助手怎样接住下一句？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/27/xiaola-boundaries.html)
-- [辣评开发记录（四十九）｜图解小辣 Agent（八）查到了 44 条评论，为什么没答出来？一次故障与修复](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/27/xiaola-evaluation.html)
-- [辣评开发记录（四十八）｜图解小辣 Agent（七）新消息插队后，“看第二条”会打开哪一条？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/27/xiaola-inbox.html)
-- [辣评开发记录（四十五）｜图解小辣 Agent（四）照片最多传几张？小知识库怎么选对规则](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/27/xiaola-knowledge.html)
+- [在飞牛 fnOS 上自建 RustDesk 服务端，从内网注册到外网接入](https://ariesoxo.github.io/%E7%B3%BB%E7%BB%9F%E8%BF%90%E7%BB%B4/2027/01/02/rustdesk-lucky.html)
+- [辣评开发记录（四十二）｜图解小辣 Agent（一） 比较过 Eino 和 LangGraph，我先用 Go 写了工具循环](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/27/xiaola-architecture.html)
+- [辣评开发记录（四十四）｜图解小辣 Agent（三） 两篇小说同名，问「这篇谁写的」时该查哪篇？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/27/xiaola-boundaries.html)
+- [辣评开发记录（四十九）｜图解小辣 Agent（八） 查到了 44 条评论，小辣却没答出谁的评分最高](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/27/xiaola-evaluation.html)
+- [辣评开发记录（四十八）｜图解小辣 Agent（七） 新消息插队后，「第二条」还指刚才那条吗？](https://ariesoxo.github.io/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95/2026/12/27/xiaola-inbox.html)
 <!-- posts:end -->
 
 ## ◈ 开源动态　<span style="color:#8b949e">/ OPEN SOURCE</span>
